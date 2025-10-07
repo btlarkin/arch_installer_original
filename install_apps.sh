@@ -83,7 +83,7 @@ done
 echo "%wheel ALL=(ALL) ALL" >> /etc/sudoers
 
 curl https://raw.githubusercontent.com/btlarkin\
-/arch_installer/main/install_user.sh > /tmp/install_user.sh;
+/arch_installer_original/main/install_user.sh > /tmp/install_user.sh;
 
 # Switch user and run the final script
 sudo -u "$name" sh /tmp/install_user.sh
